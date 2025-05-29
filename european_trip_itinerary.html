@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>European Adventure Itinerary</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #fff;
+            max-width: 210mm;
+            margin: 0 auto;
+            padding: 20mm;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            border-bottom: 3px solid #2c5aa0;
+            padding-bottom: 30px;
+        }
+        
+        .header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            color: #2c5aa0;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        
+        .header .subtitle {
+            font-size: 1.2rem;
+            color: #666;
+            font-weight: 300;
+        }
+        
+        .trip-overview {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            padding: 30px;
+            border-radius: 15px;
+            margin-bottom: 40px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        
+        .trip-overview h2 {
+            font-family: 'Playfair Display', serif;
+            color: #2c5aa0;
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        
+        .overview-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 25px;
+        }
+        
+        .overview-section h3 {
+            color: #2c5aa0;
+            font-weight: 600;
+            margin-bottom: 15px;
+            font-size: 1.1rem;
+            border-bottom: 2px solid #2c5aa0;
+            padding-bottom: 5px;
+        }
+        
+        .city-dates {
+            margin-bottom: 10px;
+        }
+        
+        .city-dates strong {
+            color: #2c5aa0;
+            font-weight: 600;
+        }
+        
+        .route-map {
+            text-align: center;
+            margin-top: 20px;
+        }
+        
+        .route-map a {
+            color: #2c5aa0;
+            text-decoration: none;
+            font-weight: 500;
+            padding: 10px 20px;
+            border: 2px solid #2c5aa0;
+            border-radius: 25px;
+            transition: all 0.3s ease;
+        }
+        
+        .route-map a:hover {
+            background: #2c5aa0;
+            color: white;
+        }
+        
+        .city-section {
+            margin-bottom: 50px;
+            page-break-inside: avoid;
+        }
+        
+        .city-header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 25px;
+            border-radius: 15px 15px 0 0;
+            margin-bottom: 0;
+        }
+        
+        .city-header h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+        
+        .city-header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+            line-height: 1.5;
+        }
+        
+        .city-content {
+            background: white;
+            border: 1px solid #e0e0e0;
+            border-top: none;
+            border-radius: 0 0 15px 15px;
+            padding: 0;
+        }
+        
+        .city-map {
+            padding: 20px;
+            background: #f8f9fa;
+            border-bottom: 1px solid #e0e0e0;
+            text-align: center;
+        }
+        
+        .city-map a {
+            color: #2c5aa0;
+            text-decoration: none;
+            font-weight: 500;
+            padding: 8px 15px;
+            border: 1px solid #2c5aa0;
+            border-radius: 20px;
+            transition: all 0.3s ease;
+        }
+        
+        .city-map a:hover {
+            background: #2c5aa0;
+            color: white;
+        }
+        
+        .day-item {
+            padding: 25px;
+            border-bottom: 1px solid #f0f0f0;
+        }
+        
+        .day-item:last-child {
+            border-bottom: none;
+        }
+        
+        .day-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+        
+        .day-date {
+            background: #2c5aa0;
+            color: white;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-weight: 600;
+            margin-right: 15px;
+            min-width: 100px;
+            text-align: center;
+        }
+        
+        .day-title {
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: #333;
+            font-family: 'Playfair Display', serif;
+        }
+        
+        .day-activities {
+            margin-left: 115px;
+        }
+        
+        .day-activities ul {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .day-activities li {
+            margin-bottom: 8px;
+            padding-left: 20px;
+            position: relative;
+        }
+        
+        .day-activities li:before {
+            content: "▸";
+            color: #2c5aa0;
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+        }
+        
+        .highlight {
+            background: linear-gradient(120deg, #a8e6cf 0%, #dcedc8 100%);
+            padding: 15px;
+            border-radius: 10px;
+            margin: 20px 0;
+            border-left: 4px solid #4caf50;
+        }
+        
+        .highlight strong {
+            color: #2e7d32;
+        }
+        
+        .embedded-map {
+            margin: 25px 0;
+            text-align: center;
+        }
+        
+        .embedded-map h4 {
+            font-family: 'Playfair Display', serif;
+            color: #2c5aa0;
+            margin-bottom: 15px;
+        }
+        
+        .city-embedded-map {
+            margin: 20px 0;
+        }
+        
+        .city-embedded-map iframe {
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        
+        .travel-route {
+            text-align: center;
+            font-size: 1.2rem;
+            font-weight: 500;
+            color: #2c5aa0;
+            margin: 20px 0;
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            border: 2px dashed #2c5aa0;
+        }
+        
+        .guide-section {
+            page-break-before: always;
+            margin-top: 60px;
+        }
+        
+        .guide-header {
+            text-align: center;
+            border-top: 3px solid #2c5aa0;
+            border-bottom: 3px solid #2c5aa0;
+            margin-bottom: 50px;
+            padding: 30px 0;
+        }
+        
+        .guide-header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            color: #2c5aa0;
+            margin-bottom: 10px;
+        }
+        
+        .guide-header .subtitle {
+            font-size: 1.2rem;
+            color: #666;
+            font-weight: 300;
+        }
+        
+        @media print {
+            body {
+                max-width: none;
+                margin: 0;
+                padding: 15mm;
+            }
+            
+            .city-section {
+                page-break-inside: avoid;
+            }
+            
+            .route-map a:hover,
+            .city-map a:hover {
+                background: transparent;
+                color: #2c5aa0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- ITINERARY SECTION -->
+    <div class="header">
+        <h1>European Adventure Itinerary</h1>
+        <p class="subtitle">Portugal • Austria • Czech Republic | June 23 - July 5, 2024</p>
+    </div>
+
+    <div class="trip-overview">
+        <h2>Trip Snapshot</h2>
+        <div class="overview-grid">
+            <div class="overview-section">
+                <h3>Cities & Dates</h3>
+                <div class="city-dates"><strong>Lisbon:</strong> June 23 - June 26 (Morning)</div>
+                <div class="city-dates"><strong>Porto:</strong> June 26 (Afternoon) - June 29 (Morning)</div>
+                <div class="city-dates"><strong>Vienna:</strong> June 29 (Evening) - July 2 (Morning)</div>
+                <div class="city-dates"><strong>Prague:</strong> July 2 (Afternoon) - July 5 (Early Morning)</div>
+            </div>
+            <div class="overview-section">
+                <h3>Key Experiences</h3>
+                <div class="city-dates"><strong>Lisbon:</strong> Historic Alfama, Belem monuments, fairytale Sintra, modern Oceanarium</div>
+                <div class="city-dates"><strong>Porto:</strong> Ribeira charm, Port wine cellars, iconic bridges, vibrant markets</div>
+                <div class="city-dates"><strong>Vienna:</strong> Imperial palaces, grand cathedrals, Prater amusement</div>
+                <div class="city-dates"><strong>Prague:</strong> Old Town Square magic, Charles Bridge, majestic Prague Castle</div>
+            </div>
+        </div>
+        
+        <div class="travel-route">
+            <strong>Travel Route:</strong> Lisbon → Porto → Vienna → Prague
+        </div>
+        
+        <div class="embedded-map">
+            <h4 style="text-align: center; margin-bottom: 15px; color: #2c5aa0;">Complete Journey Route</h4>
+            <div class="map-container" style="text-align: center; padding: 20px; background: #f8f9fa; border-radius: 10px; border: 2px solid #e0e0e0;">
+                <p style="margin-bottom: 15px; color: #666;">Interactive route map showing your complete European journey</p>
+                <div style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;">
+                    <a href="https://www.google.com/maps/dir/Lisbon,+Portugal/Porto,+Portugal/Vienna,+Austria/Prague,+Czechia" target="_blank" style="background: #2c5aa0; color: white; padding: 10px 20px; border-radius: 25px; text-decoration: none; font-weight: 500;">🗺️ View Full Route</a>
+                    <a href="https://goo.gl/maps/route-directions" target="_blank" style="background: #4285f4; color: white; padding: 10px 20px; border-radius: 25px; text-decoration: none; font-weight: 500;">📱 Mobile Directions</a>
+                </div>
+                <div style="margin-top: 15px; font-size: 0.9rem; color: #666;">
+                    <strong>Route:</strong> Lisbon (3 days) → Porto (3 days) → Vienna (3 days) → Prague (3 days)
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="city-section">
+        <div class="city-header">
+            <h2>🇵🇹 Lisbon</h2>
+            <p>Begin your European adventure in Lisbon, Portugal's vibrant capital. Explore its historic neighborhoods, marvel at iconic monuments, and indulge in delicious local cuisine. A day trip to the fairytale town of Sintra is a must!</p>
+        </div>
+        <div class="city-content">
+            <div class="city-map">
+                <div class="map-container" style="text-align: center; padding: 15px; background: #f8f9fa; border-radius: 10px; margin: 15px 0; border: 1px solid #e0e0e0;">
+                    <h4 style="color: #2c5aa0; margin-bottom: 10px; font-size: 1.1rem;">📍 Lisbon Map & Key Locations</h4>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; margin: 15px 0;">
+                        <a href="https://www.google.com/maps/place/Alfama,+Lisbon,+Portugal" target="_blank" style="background: #2c5aa0; color: white; padding: 8px 15px; border-radius: 20px; text-decoration: none; font-size: 0.9rem;">🏘️ Alfama District</a>
+                        <a href="https://www.google.com/maps/place/Bel%C3%A9m,+Lisbon,+Portugal" target="_blank" style="background: #2c5aa0; color: white; padding: 8px 15px; border-radius: 20px; text-decoration: none; font-size: 0.9rem;">🏰 Belém Area</a>
+                        <a href="https://www.google.com/maps/place/Sintra,+Portugal" target="_blank" style="background: #2c5aa0; color: white; padding: 8px 15px; border-radius: 20px; text-decoration: none; font-size: 0.9rem;">🏯 Sintra Day Trip</a>
+                        <a href="https://www.google.com/maps/place/Oceanário+de+Lisboa" target="_blank" style="background: #2c5aa0; color: white; padding: 8px 15px; border-radius: 20px; text-decoration: none; font-size: 0.9rem;">🐠 Oceanarium</a>
+                    </div>
+                    <a href="https://www.google.com/maps/place/Lisbon,+Portugal" target="_blank" style="background: #4285f4; color: white; padding: 10px 20px; border-radius: 25px; text-decoration: none; font-weight: 500; margin-top: 10px; display: inline-block;">🗺️ Full Lisbon Map</a>
+                </div>
+            </div>
+            
+            <div class="day-item">
+                <div class="day-header">
+                    <div class="day-date">June 23</div>
+                    <div class="day-title">Arrival & Alfama Charm</div>
+                </div>
+                <div class="day-activities">
+                    <ul>
+                        <li>Arrive at Lisbon Airport (LIS), transfer to hotel, settle in</li>
+                        <li>Explore historic Alfama district: narrow streets, viewpoints</li>
+                        <li>Visit Lisbon Cathedral (Se de Lisboa)</li>
+                        <li>Dinner in Alfama (Portuguese: seafood/poultry)</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="day-item">
+                <div class="day-header">
+                    <div class="day-date">June 24</div>
+                    <div class="day-title">Imperial Grandeur</div>
+                </div>
+                <div class="day-activities">
+                    <ul>
+                        <li>Visit Sao Jorge Castle for panoramic views</li>
+                        <li>Explore Belem: Belem Tower & Jeronimos Monastery</li>
+                        <li>Try a Pastel de Nata from Pasteis de Belem</li>
+                        <li>Dinner in Chiado or Bairro Alto (fish/vegetarian/pizza)</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="day-item">
+                <div class="day-header">
+                    <div class="day-date">June 25</div>
+                    <div class="day-title">Sintra's Fairytale</div>
+                </div>
+                <div class="day-activities">
+                    <ul>
+                        <li>Full day trip to Sintra</li>
+                        <li><strong>Morning:</strong> Visit Pena Palace (colorful exterior & park)</li>
+                        <li><strong>Afternoon:</strong> Explore Quinta da Regaleira (Initiation Well, grottoes)</li>
+                        <li><strong>Evening:</strong> Return to Lisbon, Indian Dinner</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="day-item">
+                <div class="day-header">
+                    <div class="day-date">June 26</div>
+                    <div class="day-title">Ocean Wonders & To Porto</div>
+                </div>
+                <div class="day-activities">
+                    <ul>
+                        <li>Explore the Oceanario de Lisboa (Lisbon Oceanarium)</li>
+                        <li>Optional: Ride Santa Justa Lift for city views</li>
+                        <li><strong>Afternoon:</strong> High-speed train to Porto (approx. 3 hours)</li>
+                        <li>Arrive in Porto, check in</li>
+                        <li>Dinner in Ribeira district (grilled fish/chicken)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="city-section">
+        <div class="city-header">
+            <h2>🇵🇹 Porto</h2>
+            <p>Discover the unique charm of Porto, from its historic Ribeira district and iconic Dom Luis I Bridge to the world-famous Port wine cellars. Enjoy scenic river views and the lively atmosphere of this captivating city.</p>
+        </div>
+        <div class="city-content">
+            <div class="city-map">
+                <div class="map-container" style="text-align: center; padding: 15px; background: #f8f9fa; border-radius: 10px; margin: 15px 0; border: 1px solid #e0e0e0;">
+                    <h4 style="color: #2c5aa0; margin-bottom: 10px; font-size: 1.1rem;">📍 Porto Map & Key Locations</h4>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; margin: 15px 0;">
+                        <a href="https://www.google.com/maps/place/Ribeira,+Porto,+Portugal" target="_blank" style="background: #2c5aa0; color: white; padding: 8px 15px; border-radius: 20px; text-decoration: none; font-size: 0.9rem;">🏘️ Ribeira District</a>
+                        <a href="https://www.google.com/maps/place/Dom+Lu%C3%ADs+I+Bridge" target="_blank" style="background: #2c5aa0; color: white; padding: 8px 15px; border-radius: 20px; text-decoration: none; font-size: 0.9rem;">🌉 Dom Luis Bridge</a>
+                        <a href="https://www.google.com/maps/place/Vila+Nova+de+Gaia,+Portugal" target="_blank" style="background: #2c5aa0; color: white; padding: 8px 15px; border-radius: 20px; text-decoration: none; font-size: 0.9rem;">🍷 Port Wine Cellars</a>
+                        <a href="https://www.google.com/maps/place/Livraria+Lello" target="_blank" style="background: #2c5aa0; color: white; padding: 8px 15px; border-radius: 20px; text-decoration: none; font-size: 0.9rem;">📚 Livraria Lello</a>
+                    </div>
+                    <a href="https://www.google.com/maps/place/Porto,+Portugal" target="_blank" style="background: #4285f4; color: white; padding: 10px 20px; border-radius: 25px; text-decoration: none; font-weight: 500; margin-top: 10px; display: inline-block;">🗺️ Full Porto Map</a>
+                </div>
+            </div>
+            
+            <div class="day-item">
+                <div class="day-header">
+                    <div class="day-date">June 27</div>
+                    <div class="day-title">Riverside Charm & Port</div>
+                </div>
+                <div class="day-activities">
+                    <ul>
+                        <li>Visit Sao Bento Train Station (azulejo tiles)</li>
+                        <li>Climb Clerigos Church Tower for views</li>
+                        <li>Brief visit to Livraria Lello (expect crowds)</li>
+                        <li>Cross Dom Luis I Bridge to Vila Nova de Gaia</li>
+                        <li>Tour a Port wine cellar & enjoy a tasting</li>
+                        <li><strong>Evening:</strong> Six Bridges Cruise on the Douro River</li>
+                        <li>Dinner in Vila Nova de Gaia (fish/varied options)</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="day-item">
+                <div class="day-header">
+                    <div class="day-date">June 28</div>
+                    <div class="day-title">Culture & Last Bites</div>
+                </div>
+                <div class="day-activities">
+                    <ul>
+                        <li>Visit Porto Cathedral (Se do Porto) & cloisters</li>
+                        <li>Wander through Bolhao Market</li>
+                        <li>Stroll Rua Santa Catarina & see Cafe Majestic</li>
+                        <li>Farewell dinner in Porto (seafood/poultry/vegetarian)</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="day-item">
+                <div class="day-header">
+                    <div class="day-date">June 29</div>
+                    <div class="day-title">To Vienna</div>
+                </div>
+                <div class="day-activities">
+                    <ul>
+                        <li>Leisurely breakfast in Porto. Last-minute exploration if time</li>
+                        <li><strong>Late Afternoon/Evening:</strong> Travel to Porto Airport (OPO) for flight to Vienna (VIE)</li>
+                        <li><strong>Late Evening:</strong> Arrive in Vienna, transfer to hotel, check in</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="city-section">
+        <div class="city-header">
+            <h2>🇦🇹 Vienna</h2>
+            <p>Experience the imperial grandeur of Vienna. Visit magnificent palaces, explore historic cathedrals, enjoy world-class music, and perhaps a thrill at the famous Prater amusement park.</p>
+        </div>
+        <div class="city-content">
+            <div class="city-map">
+                <div class="map-container" style="text-align: center; padding: 15px; background: #f8f9fa; border-radius: 10px; margin: 15px 0; border: 1px solid #e0e0e0;">
+                    <h4 style="color: #2c5aa0; margin-bottom: 10px; font-size: 1.1rem;">📍 Vienna Map & Key Locations</h4>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; margin: 15px 0;">
+                        <a href="https://www.google.com/maps/place/Schönbrunn+Palace" target="_blank" style="background: #2c5aa0; color: white; padding: 8px 15px; border-radius: 20px; text-decoration: none; font-size: 0.9rem;">🏰 Schönbrunn Palace</a>
+                        <a href="https://www.google.com/maps/place/Hofburg+Palace" target="_blank" style="background: #2c5aa0; color: white; padding: 8px 15px; border-radius: 20px; text-decoration: none; font-size: 0.9rem;">👑 Hofburg Palace</a>
+                        <a href="https://www.google.com/maps/place/Prater+Vienna" target="_blank" style="background: #2c5aa0; color: white; padding: 8px 15px; border-radius: 20px; text-decoration: none; font-size: 0.9rem;">🎡 Prater Park</a>
+                        <a href="https://www.google.com/maps/place/St.+Stephen's+Cathedral" target="_blank" style="background: #2c5aa0; color: white; padding: 8px 15px; border-radius: 20px; text-decoration: none; font-size: 0.9rem;">⛪ St. Stephen's</a>
+                    </div>
+                    <a href="https://www.google.com/maps/place/Vienna,+Austria" target="_blank" style="background: #4285f4; color: white; padding: 10px 20px; border-radius: 25px; text-decoration: none; font-weight: 500; margin-top: 10px; display: inline-block;">🗺️ Full Vienna Map</a>
+                </div>
+            </div>
+            
+            <div class="day-item">
+                <div class="day-header">
+                    <div class="day-date">June 30</div>
+                    <div class="day-title">Imperial Splendor</div>
+                </div>
+                <div class="day-activities">
+                    <ul>
+                        <li><strong>Morning:</strong> Schonbrunn Palace (rooms, gardens, Gloriette)</li>
+                        <li><strong>Afternoon:</strong> Hofburg Palace complex (Imperial Apartments, Sisi Museum)</li>
+                        <li><strong>Evening:</strong> Classic Viennese dinner (fish/vegetarian/poultry)</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="day-item">
+                <div class="day-header">
+                    <div class="day-date">July 1</div>
+                    <div class="day-title">Amusement & Art</div>
+                </div>
+                <div class="day-activities">
+                    <ul>
+                        <li><strong>Morning:</strong> Prater Amusement Park & Giant Ferris Wheel</li>
+                        <li><strong>Afternoon:</strong> St. Stephen's Cathedral (climb tower)</li>
+                        <li>Explore Belvedere Palace (Klimt's "The Kiss")</li>
+                        <li><strong>Evening:</strong> Indian Dinner</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="day-item">
+                <div class="day-header">
+                    <div class="day-date">July 2</div>
+                    <div class="day-title">Journey to Prague</div>
+                </div>
+                <div class="day-activities">
+                    <ul>
+                        <li>Final Viennese breakfast</li>
+                        <li><strong>Late Morning/Afternoon:</strong> Train to Prague (approx. 4 hours)</li>
+                        <li>Arrive in Prague, check in</li>
+                        <li><strong>Evening:</strong> Explore Old Town Square, see Astronomical Clock, Charles Bridge</li>
+                        <li>Dinner in Old Town (traditional Czech - non-red meat)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="city-section">
+        <div class="city-header">
+            <h2>🇨🇿 Prague</h2>
+            <p>Conclude your journey in the enchanting city of Prague. Discover its fairytale castle, historic Old Town Square, iconic Charles Bridge, and the poignant Jewish Quarter.</p>
+        </div>
+        <div class="city-content">
+            <div class="city-map">
+                <div class="map-container" style="text-align: center; padding: 15px; background: #f8f9fa; border-radius: 10px; margin: 15px 0; border: 1px solid #e0e0e0;">
+                    <h4 style="color: #2c5aa0; margin-bottom: 10px; font-size: 1.1rem;">📍 Prague Map & Key Locations</h4>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; margin: 15px 0;">
+                        <a href="https://www.google.com/maps/place/Prague+Castle" target="_blank" style="background: #2c5aa0; color: white; padding: 8px 15px; border-radius: 20px; text-decoration: none; font-size: 0.9rem;">🏰 Prague Castle</a>
+                        <a href="https://www.google.com/maps/place/Charles+Bridge" target="_blank" style="background: #2c5aa0; color: white; padding: 8px 15px; border-radius: 20px; text-decoration: none; font-size: 0.9rem;">🌉 Charles Bridge</a>
+                        <a href="https://www.google.com/maps/place/Old+Town+Square" target="_blank" style="background: #2c5aa0; color: white; padding: 8px 15px; border-radius: 20px; text-decoration: none; font-size: 0.9rem;">🏛️ Old Town Square</a>
+                        <a href="https://www.google.com/maps/place/Jewish+Quarter+Prague" target="_blank" style="background: #2c5aa0; color: white; padding: 8px 15px; border-radius: 20px; text-decoration: none; font-size: 0.9rem;">🕍 Jewish Quarter</a>
+                    </div>
+                    <a href="https://www.google.com/maps/place/Prague,+Czechia" target="_blank" style="background: #4285f4; color: white; padding: 10px 20px; border-radius: 25px; text-decoration: none; font-weight: 500; margin-top: 10px; display: inline-block;">🗺️ Full Prague Map</a>
+                </div>
+            </div>
+            
+            <div class="day-item">
+                <div class="day-header">
+                    <div class="day-date">July 3</div>
+                    <div class="day-title">Castle & Lesser Town</div>
+                </div>
+                <div class="day-activities">
+                    <ul>
+                        <li><strong>Morning:</strong> Prague Castle complex (St. Vitus, Old Royal Palace, Golden Lane)</li>
+                        <li><strong>Afternoon:</strong> Explore Lesser Town (Mala Strana), St. Nicholas Church, John Lennon Wall</li>
+                        <li><strong>Evening:</strong> Dinner in Lesser Town or Old Town (varied menu)</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="day-item">
+                <div class="day-header">
+                    <div class="day-date">July 4</div>
+                    <div class="day-title">Jewish Quarter & Views</div>
+                </div>
+                <div class="day-activities">
+                    <ul>
+                        <li><strong>Morning:</strong> Explore historic Jewish Quarter (Josefov)</li>
+                        <li><strong>Afternoon:</strong> Explore Wenceslas Square or climb Petrin Hill (funicular, tower, maze)</li>
+                        <li><strong>Evening:</strong> Farewell dinner in Prague (varied, non-red meat)</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="day-item">
+                <div class="day-header">
+                    <div class="day-date">July 5</div>
+                    <div class="day-title">Departure</div>
+                </div>
+                <div class="day-activities">
+                    <ul>
+                        <li><strong>Early Morning:</strong> Travel to Vaclav Havel Airport Prague (PRG) for flight to SFO</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="highlight">
+        <strong>Bon Voyage!</strong> Your European adventure awaits across four magnificent cities. Safe travels and enjoy every moment of this incredible journey through Portugal, Austria, and the Czech Republic!
+    </div>
+
+    <!-- TRAVEL GUIDE SECTION -->
+    <div class="guide-section">
+        <div class="guide-header">
+            <h1>📚 European Discovery Guide</h1>
+            <p class="subtitle">Fascinating History & Geography of Your Journey</p>
+        </div>
+
+        <!-- PORTUGAL GUIDE -->
+        <div class="city-section">
+            <div class="city-header" style="background: linear-gradient(135deg, #c41e3a 0%, #228b22 100%);">
+                <h2>🇵🇹 Portugal: Land of Explorers</h2>
+                <p>Discover the rich maritime heritage and unique culture of Europe's westernmost nation</p>
+            </div>
+            <div class="city-content">
+                <div style="padding: 30px;">
+                    <h3 style="color: #c41e3a; font-size: 1.4rem; margin-bottom: 20px; border-bottom: 2px solid #c41e3a; padding-bottom: 10px;">🌍 Geography & Location</h3>
+                    <div style="background: #f8f9fa; padding: 20px; border-radius: 10px; margin-bottom: 25px;">
+                        <ul style="list-style: none; padding: 0;">
+                            <li style="margin-bottom: 12px; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0; color: #c41e3a;">🗺️</span><strong>Westernmost Point:</strong> Portugal is the westernmost country in mainland Europe, with 832km of Atlantic coastline</li>
+                            <li style="margin-bottom: 12px; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0; color: #c41e3a;">🏔️</span><strong>Diverse Landscapes:</strong> From northern mountains to southern beaches, with the Tagus River dividing distinct regions</li>
+                            <li style="margin-bottom: 12px; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0; color: #c41e3a;">🌊</span><strong>Strategic Position:</strong> Gateway between Europe and Africa, controlling Atlantic sea routes for centuries</li>
+                            <li style="margin-bottom: 12px; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0; color: #c41e3a;">🏛️</span><strong>Ancient Origins:</strong> Inhabited by Celts, Romans, and Moors before becoming an independent kingdom in 1143</li>
+                        </ul>
+                    </div>
+
+                    <h3 style="color: #c41e3a; font-size: 1.4rem; margin-bottom: 20px; border-bottom: 2px solid #c41e3a; padding-bottom: 10px;">⚓ Age of Exploration Legacy</h3>
+                    <div style="background: #f0f8ff; padding: 20px; border-radius: 10px; margin-bottom: 25px;">
+                        <ul style="list-style: none; padding: 0;">
+                            <li style="margin-bottom: 12px; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0; color: #c41e3a;">🧭</span><strong>Maritime Pioneers:</strong> Portuguese navigators discovered sea routes to India, Brazil, and established the first global empire</li>
+                            <li style="margin-bottom: 12px; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0; color: #c41e3a;">💰</span><strong>Spice Trade:</strong> Controlled lucrative spice routes from Asia, making Lisbon one of Europe's wealthiest cities</li>
+                            <li style="margin-bottom: 12px; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0; color: #c41e3a;">🏰</span><strong>Belém's Importance:</strong> The Tower of Belém was built to defend the harbor where explorers departed and returned</li>
+                            <li style="margin-bottom: 12px; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0; color: #c41e3a;">🎨</span><strong>Manueline Architecture:</strong> Unique Portuguese style celebrating maritime discoveries, seen in Jerónimos Monastery</li>
+                        </ul>
+                    </div>
+
+                    <h3 style="color: #c41e3a; font-size: 1.4rem; margin-bottom: 20px; border-bottom: 2px solid #c41e3a; padding-bottom: 10px;">🏛️ Lisbon: Phoenix from the Ashes</h3>
+                    <div style="background: #fff8dc; padding: 20px; border-radius: 10px; margin-bottom: 25px;">
+                        <ul style="list-style: none; padding: 0;">
+                            <li style="margin-bottom: 12px; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0; color: #c41e3a;">🌋</span><strong>Great Earthquake (1755):</strong> Devastating 9.0 earthquake, tsunami, and fire destroyed 85% of Lisbon</li>
+                            <li style="margin-bottom: 12px; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0; color: #c41e3a;">🏗️</span><strong>Pombaline Reconstruction:</strong> Rebuilt with Europe's first earthquake-resistant architecture and grid street system</li>
+                            <li style="margin-bottom: 12px; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0; color: #c41e3a;">🏘️</span><strong>Alfama Survivor:</strong> The medieval Alfama district survived the earthquake, preserving authentic medieval streets</li>
+                            <li style="margin-bottom: 12px; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0; color: #c41e3a;">🎭</span><strong>Fado Origins:</strong> The soulful Fado music genre was born in Alfama's taverns in the 1820s</li>
+                        </ul>
+                    </div>
+
+                    <h3 style="color: #c41e3a; font-size: 1.4rem; margin-bottom: 20px; border-bottom: 2px solid #c41e3a; padding-bottom: 10px;">🍷 Porto: The Invicta City</h3>
+                    <div style="background: #f5f5dc; padding: 20px; border-radius: 10px;">
+                        <ul style="list-style: none; padding: 0;">
+                            <li style="margin-bottom: 12px; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0; color: #c41e3a;">👑</span><strong>Royal Origins:</strong> Porto gave its name to both Portugal and the famous Port wine</li>
+                            <li style="margin-bottom: 12px; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0; color: #c41e3a;">🍇</span><strong>Port Wine History:</strong> Created in the 17th century for British market, aged in Vila Nova de Gaia cellars</li>
+                            <li style="margin-bottom: 12px; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0; color: #c41e3a;">🌉</span><strong>Engineering Marvel:</strong> Dom Luís I Bridge was designed by a student of Gustave Eiffel in 1886</li>
+                            <li style="margin-bottom: 12px; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0; color: #c41e3a;">🎨</span><strong>Azulejo Tiles:</strong> São Bento Station features 20,000 hand-painted tiles depicting Portuguese history</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- AUSTRIA GUIDE -->
+        <div class="city-section">
+            <div class="city-header" style="background: linear-gradient(135deg, #ed2939 0%, #ffffff 50%, #ed2939 100%);">
+                <h2>🇦🇹 Austria: Heart of Empire</h2>
+                <p>Experience the grandeur of the Habsburg dynasty and classical music capital</p>
+            </div>
+            <div class="city-content">
+                <div style="padding: 30px;">
+                    <h3 style="color: #ed2939; font-size: 1.4rem; margin-bottom: 20px; border-bottom: 2px solid #ed2939; padding-bottom: 10px;">🏔️ Alpine Geography</h3>
+                    <div style="background: #f8f9fa; padding: 20px; border-radius: 10px; margin-bottom: 25px;">
+                        <ul style="list-style: none; padding: 0;">
+                            <li style="margin-bottom: 12px; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0; color: #ed2939;">⛰️</span><strong>Mountain Nation:</strong> 62% of Austria is covered by the Eastern Alps, creating natural barriers and trade routes</li>
+                            <li style="margin-bottom: 12px; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0; color: #ed2939;">🌊</span><strong>Danube Gateway:</strong> The Danube River valley provided Vienna's strategic importance as Eastern Europe's gateway</li>
+                            <li style="margin-bottom: 12px; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0; color: #ed2939;">🛣️</span><strong>Crossroads Position:</strong> Located at the intersection of Germanic, Slavic, and Hungarian cultural spheres</li>
+                            <li style="margin-bottom: 12px; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0; color: #ed2939;">❄️</span><strong>Climate Influence:</strong> Continental climate with Alpine influence, shaping architecture and lifestyle</li>
+                        </ul>
+                    </div>
+
+                    <h3 style="color: #ed2939; font-size: 1.4rem; margin-bottom: 20px; border-bottom: 2px solid #ed2939; padding-bottom: 10px;">👑 Habsburg Empire Legacy</h3>
+                    <div style="background: #f0f8ff; padding: 20px; border-radius: 10px; margin-bottom: 25px;">
+                        <ul style="list-style: none; padding: 0;">
+                            <li style="margin-bottom: 12px; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0; color: #ed2939;">🏰</span><strong>600-Year Dynasty:</strong> The Habsburgs ruled Austria-Hungary from 1278-1918, one of Europe's longest dynasties</li>
+                            <li style="margin-bottom: 12px; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0; color: #ed2939;">🌍</span><strong>Multi-Ethnic Empire:</strong> At its peak, ruled 50 million people speaking 11 different languages</li>
+                            <li style="margin-bottom: 12px; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0; color: #ed2939;">💍</span><strong>Strategic Marriages:</strong> Famous for diplomatic marriages - "Others wage war, you, happy Austria, marry!"</li>
+                            <li style="margin-bottom: 12px; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0; color: #ed2939;">🎭</span><strong>Cultural Patronage:</strong> Sponsored Mozart, Beethoven, Strauss, and countless artists who shaped European culture</li>
+                        </ul>
+                    </div>
+
+                    <h3 style="color: #ed2939; font-size: 1.4rem; margin-bottom: 20px; border-bottom: 2px solid #ed2939; padding-bottom: 10px;">🏛️ Vienna: Imperial Capital</h3>
+                    <div style="background: #fff8dc; padding: 20px; border-radius: 10px; margin-bottom: 25px;">
+                        <ul style="list-style: none; padding: 0;">
+                            <li style="margin-bottom: 12px; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0; color: #ed2939;">🛡️</span><strong>Ottoman Siege Defense:</strong> Vienna's 1683 victory over Ottoman forces saved Christian Europe, earning it "Savior of the West" title</li>
+                            <li style="margin-bottom: 12px; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0; color: #ed2939;">☕</span><strong>Coffee Culture Birth:</strong> Coffee houses began after 1683 siege, using beans left by retreating Ottomans</li>
+                            <li style="margin-bottom: 12px; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0; color: #ed2939;">🏰</span><strong>Schönbrunn Palace:</strong> Built to rival Versailles, with 1,441 rooms and a park larger than Monaco</li>
+                            <li style="margin-bottom: 12px; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0; color: #ed2939;">👸</span><strong>Empress Sisi Mystery:</strong> Elisabeth of Austria, known as Sisi, was assassinated in Geneva in 1898 by an Italian anarchist</li>
+                        </ul>
+                    </div>
+
+                    <h3 style="color: #ed2939; font-size: 1.4rem; margin-bottom: 20px; border-bottom: 2px solid #ed2939; padding-bottom: 10px;">🎼 Musical Capital</h3>
+                    <div style="background: #f5f5dc; padding: 20px; border-radius: 10px;">
+                        <ul style="list-style: none; padding: 0;">
+                            <li style="margin-bottom: 12px; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0; color: #ed2939;">🎹</span><strong>Classical Music Hub:</strong> Mozart, Beethoven, Schubert, Brahms, and Strauss all lived and worked in Vienna</li>
+                            <li style="margin-bottom: 12px; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0; color: #ed2939;">💃</span><strong>Waltz Birthplace:</strong> The Viennese Waltz originated here in the 18th century, revolutionizing European dance</li>
+                            <li style="margin-bottom: 12px; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0; color: #ed2939;">🏛️</span><strong>Opera Tradition:</strong> Vienna State Opera, opened in 1869, hosts 350 performances annually</li>
+                            <li style="margin-bottom: 12px; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0; color: #ed2939;">🎪</span><strong>Prater History:</strong> Former imperial hunting ground, opened to public in 1766; the Ferris wheel built for 1897 World's Fair</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- CZECH REPUBLIC GUIDE -->
+        <div class="city-section">
+            <div class="city-header" style="background: linear-gradient(135deg, #d7141a 0%, #ffffff 50%, #11457e 100%);">
+                <h2>🇨🇿 Czech Republic: Bohemian Heart</h2>
+                <p>Explore the crossroads of Central Europe and its thousand-year history</p>
+            </div>
+            <div class="city-content">
+                <div style="padding: 30px;">
+                    <h3 style="color: #d7141a; font-size: 1.4rem; margin-bottom: 20px; border-bottom: 2px solid #d7141a; padding-bottom: 10px;">🗺️ Central European Crossroads</h3>
+                    <div style="background: #f8f9fa; padding: 20px; border-radius: 10px; margin-bottom: 25px;">
+                        <ul style="list-style: none; padding: 0;">
+                            <li style="margin-bottom: 12px; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0; color: #d7141a;">🏔️</span><strong>Landlocked Position:</strong> Surrounded by Germany, Austria, Slovakia, and Poland - truly Central European</li>
+                            <li style="margin-bottom: 12px; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0; color: #d7141a;">🌊</span><strong>River Systems:</strong> Elbe River flows north to North Sea, Morava south to Danube, dividing the country</li>
+                            <li style="margin-bottom: 12px; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0; color: #d7141a;">🏛️</span><strong>Historic Regions:</strong> Bohemia (west), Moravia (east), and Silesia (northeast) each with distinct cultures</li>
+                            <li style="margin-bottom: 12px; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0; color: #d7141a;">⛰️</span><strong>Varied Landscape:</strong> From Bohemian Basin plains to Sudeten Mountains, creating diverse microclimates</li>
+                        </ul>
+                    </div>
+
+                    <h3 style="color: #d7141a; font-size: 1.4rem; margin-bottom: 20px; border-bottom: 2px solid #d7141a; padding-bottom: 10px;">👑 Holy Roman Empire Era</h3>
+                    <div style="background: #f0f8ff; padding: 20px; border-radius: 10px; margin-bottom: 25px;">
+                        <ul style="list-style: none; padding: 0;">
+                            <li style="margin-bottom: 12px; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0; color: #d7141a;">⚔️</span><strong>Charles IV Legacy:</strong> Holy Roman Emperor (1346-1378) made Prague the empire's capital, larger than Paris or London</li>
+                            <li style="margin-bottom: 12px; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0; color: #d7141a;">🎓</span><strong>Educational Pioneer:</strong> Charles University (1348) was the first university in Central Europe</li>
+                            <li style="margin-bottom: 12px; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0; color: #d7141a;">🌉</span><strong>Charles Bridge Origins:</strong> Built to replace Judith Bridge after flood, took 45 years to complete (1357-1402)</li>
+                            <li style="margin-bottom: 12px; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0; color: #d7141a;">💎</span><strong>Crown Jewels:</strong> St. Vitus Cathedral houses Bohemian Crown Jewels, including St. Wenceslas Crown</li>
+                        </ul>
+                    </div>
+
+                    <h3 style="color: #d7141a; font-size: 1.4rem; margin-bottom: 20px; border-bottom: 2px solid #d7141a; padding-bottom: 10px;">🔥 Religious Revolution</h3>
+                    <div style="background: #fff8dc; padding: 20px; border-radius: 10px; margin-bottom: 25px;">
+                        <ul style="list-style: none; padding: 0;">
+                            <li style="margin-bottom: 12px; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0; color: #d7141a;">📜</span><strong>Jan Hus Reformation:</strong> Czech reformer preceded Martin Luther by 100 years, burned at stake in 1415</li>
+                            <li style="margin-bottom: 12px; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0; color: #d7141a;">🪟</span><strong>Defenestration of Prague:</strong> 1618 throwing of Habsburg officials from Prague Castle window sparked Thirty Years' War</li>
+                            <li style="margin-bottom: 12px; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0; color: #d7141a;">⚰️</span><strong>Battle of White Mountain:</strong> 1620 defeat ended Czech independence for 300 years under Habsburg rule</li>
+                            <li style="margin-bottom: 12px; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0; color: #d7141a;">📚</span><strong>Cultural Suppression:</strong> German became official language, Czech literature and identity nearly disappeared</li>
+                        </ul>
+                    </div>
+
+                    <h3 style="color: #d7141a; font-size: 1.4rem; margin-bottom: 20px; border-bottom: 2px solid #d7141a; padding-bottom: 10px;">🏛️ Prague: City of a Hundred Spires</h3>
+                    <div style="background: #f5f5dc; padding: 20px; border-radius: 10px; margin-bottom: 25px;">
+                        <ul style="list-style: none; padding: 0;">
+                            <li style="margin-bottom: 12px; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0; color: #d7141a;">🏰</span><strong>Largest Castle Complex:</strong> Prague Castle is the world's largest ancient castle complex at 70,000 m²</li>
+                            <li style="margin-bottom: 12px; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0; color: #d7141a;">🕰️</span><strong>Astronomical Clock:</strong> Installed in 1410, it's the third-oldest astronomical clock still operating</li>
+                            <li style="margin-bottom: 12px; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0; color: #d7141a;">🎭</span><strong>Gothic Architecture:</strong> Largest collection of Gothic and Baroque buildings in Europe</li>
+                            <li style="margin-bottom: 12px; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0; color: #d7141a;">✡️</span><strong>Ancient Jewish Quarter:</strong> One of Europe's oldest Jewish communities, dating back to the 10th century</li>
+                        </ul>
+                    </div>
+
+                    <h3 style="color: #d7141a; font-size: 1.4rem; margin-bottom: 20px; border-bottom: 2px solid #d7141a; padding-bottom: 10px;">🕊️ Modern Liberation</h3>
+                    <div style="background: #e6f3ff; padding: 20px; border-radius: 10px;">
+                        <ul style="list-style: none; padding: 0;">
+                            <li style="margin-bottom: 12px; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0; color: #d7141a;">🌹</span><strong>Velvet Revolution:</strong> 1989 peaceful overthrow of communism, led by playwright Václav Havel</li>
+                            <li style="margin-bottom: 12px; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0; color: #d7141a;">🎬</span><strong>Film Capital:</strong> Prague's preserved architecture makes it "Hollywood of Europe" - filming location for countless movies</li>
+                            <li style="margin-bottom: 12px; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0; color: #d7141a;">🍺</span><strong>Beer Nation:</strong> Czechs consume more beer per capita than any other country - beer is often cheaper than water!</li>
+                            <li style="margin-bottom: 12px; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0; color: #d7141a;">🎨</span><strong>Art Nouveau Heritage:</strong> Alphonse Mucha's Art Nouveau style originated here, influencing global design</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- TRAVEL CONNECTIONS -->
+        <div class="city-section">
+            <div class="city-header" style="background: linear-gradient(135deg, #4a90e2 0%, #7b68ee 100%);">
+                <h2>🚄 Your Journey Connections</h2>
+                <p>Understanding the historical and geographical links between your destinations</p>
+            </div>
+            <div class="city-content">
+                <div style="padding: 30px;">
+                    <h3 style="color: #4a90e2; font-size: 1.4rem; margin-bottom: 20px; border-bottom: 2px solid #4a90e2; padding-bottom: 10px;">🌍 Historical Connections</h3>
+                    <div style="background: #f0f8ff; padding: 20px; border-radius: 10px; margin-bottom: 25px;">
+                        <ul style="list-style: none; padding: 0;">
+                            <li style="margin-bottom: 12px; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0; color: #4a90e2;">👑</span><strong>Royal Marriages:</strong> Habsburg and Portuguese royal families intermarried multiple times throughout history</li>
+                            <li style="margin-bottom: 12px; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0; color: #4a90e2;">⛪</span><strong>Religious Reformation:</strong> All three regions experienced major religious upheavals that shaped modern Europe</li>
+                            <li style="margin-bottom: 12px; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0; color: #4a90e2;">🎭</span><strong>Cultural Exchange:</strong> Musicians, artists, and architects traveled between these courts, sharing styles and techniques</li>
+                            <li style="margin-bottom: 12px; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0; color: #4a90e2;">📚</span><strong>Literary Heritage:</strong> All three regions contributed major works to European literature and philosophy</li>
+                        </ul>
