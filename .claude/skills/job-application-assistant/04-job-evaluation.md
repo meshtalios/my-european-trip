@@ -63,19 +63,23 @@ Does this role advance career goals and contain tasks that energize?
 | 0-39 | Dead end or backwards step |
 
 **Career goals:**
-- Grow into a Director of Software Engineering or VP of Engineering role
-- Lead large-scale engineering orgs working on AI/ML, platform, or marketplace systems
-- Drive measurable business outcomes ($X savings, Xms latency, X% reduction in fraud/cost)
-- Build and develop strong engineering teams, especially in AI-adjacent domains
+- Senior EM or Director role in AI infrastructure, ML platform, or AI product engineering
+- Operate as a hands-on leader who owns product strategy, technical roadmap, AND engineering execution — not just people management
+- Join a company where AI/ML is core to the product, not a support function
+- Build engineering orgs that ship AI-native products or platforms with measurable business impact
+
+**Positioning statement for applications:**
+> Hands-on engineering leader who spans product strategy, technical roadmap, and execution. Has shipped 0-to-1 products (Lyft vehicle rentals, SpaceMatch), led multi-team AI/LLM platform programs, and delivered $40M in operational savings through LLM-enabled systems. Brings staff-level technical judgment to AI infra, model serving, RAG systems, and agentic workflows.
 
 **Motivation filter:** Evaluate not just whether he *can* do the tasks, but whether the tasks will *energize* him. Consider:
-- Tasks that energize: Building 0-to-1 products, LLM/AI strategy, cross-functional leadership, mentoring, solving ambiguous hard problems, platform governance
-- Tasks that drain: Pure maintenance work, highly siloed roles with no cross-functional scope, roles with no people management
-- Non-task factors: Team caliber, autonomy to set technical direction, company investment in AI/ML, clear growth path to Director/VP
+- Tasks that energize: AI/LLM system design, 0-to-1 product strategy and roadmap, cross-functional leadership, platform governance with measurable impact, mentoring
+- Tasks that drain: Pure maintenance/reliability work with no product or AI scope, siloed roles without cross-functional influence, roles with no people management
+- Non-task factors: Company's AI conviction and investment, team technical caliber, autonomy to set AI strategy, clear path to Director/VP
 
 **Life situation alignment:**
-- **Location**: SF Bay Area (Dublin, CA); open to remote or hybrid Bay Area; no relocation
+- **Location**: SF Bay Area (Dublin, CA); strongly prefer remote or hybrid; no relocation
 - **Seniority**: Targeting Senior EM, Director, VP — not IC roles
+- **AI scope**: Must have meaningful AI/ML product or infrastructure scope; will not consider purely ops/backend roles without AI angle
 
 ### 6. Salary Benchmark (Optional)
 

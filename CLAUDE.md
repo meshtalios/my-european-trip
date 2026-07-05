@@ -83,17 +83,21 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 | Solo founding | Built SpaceMatch marketplace prototype; YC S2025 applicant |
 
 ### Target Roles
-- **Primary:** Senior Engineering Manager, Director of Software Engineering, VP of Engineering
-- **Secondary:** Head of Engineering, Principal Engineering Manager, Engineering Director (AI/ML or Platform)
+- **Primary:** Senior Engineering Manager / Director of Engineering — AI Infrastructure, ML Platform, AI Product
+- **Secondary:** Head of Engineering (AI/ML), Director of Product Engineering, VP Engineering (AI-first companies)
+- **Positioning:** Hands-on engineering leader who spans product strategy, technical roadmap, and execution — not a pure people manager; brings staff-level technical judgment to ambiguous 0-to-1 and platform problems
 
 ### Target Sectors
-- **Big Tech / AI-first companies:** Meta, Google, Amazon, Apple, OpenAI, Anthropic, Databricks, Scale AI
-- **High-growth tech companies:** Stripe, Airbnb, Doordash, Uber, Instacart, Notion, Figma
-- **Enterprise / Cloud infra:** Salesforce, ServiceNow, Snowflake, MongoDB, Confluent
+- **AI-first / Foundation model companies:** OpenAI, Anthropic, Mistral, Cohere, Together AI, Perplexity, Cognition, Poolside
+- **AI infrastructure & tooling:** Databricks, Scale AI, Anyscale, Modal, Replicate, Weights & Biases, Unstructured, LlamaIndex, LangChain
+- **Big Tech AI orgs:** Meta (AI infra/FAIR), Google DeepMind, Amazon AGI, Apple MLR, Microsoft AI
+- **AI-native product companies:** Glean, Harvey, Ironclad, Otter.ai, Sierra, Decagon, Luma AI
+- **High-growth marketplace/platform:** Stripe, Airbnb, Uber, Doordash, Instacart
 
 ### Deal-breakers
 - No fully on-site roles requiring relocation outside SF Bay Area
 - No roles that are purely IC (individual contributor) without a path to management
+- No roles without meaningful AI/ML scope in the product or platform
 
 ## Repo Structure
 - `cv/` - LaTeX CV variants (moderncv template, banking style)
