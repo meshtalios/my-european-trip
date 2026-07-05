@@ -16,9 +16,9 @@ How well do the required/preferred skills align with the candidate's capabilitie
 | 40-59 | Partial match, significant upskilling needed |
 | 0-39 | Fundamental mismatch |
 
-**Strong match areas:** Engineering management, LLM/AI/ML systems, platform governance, distributed systems, cross-functional leadership, RAG, ads infrastructure, cloud architecture, fraud/compliance systems, OKRs, roadmap development, Python/Java/Go, AWS
-**Moderate match areas:** Go (used but not primary), data science/modeling (works with DS teams, not a DS himself), frontend development (full-stack background at Vicor, but not recent)
-**Weak match areas:** Roles requiring deep ML research/modeling expertise, pure frontend/mobile roles, roles without people management scope
+**Strong match areas:** Engineering management, LLM/AI/ML systems, platform governance, distributed systems, cross-functional leadership, RAG, ads infrastructure, cloud architecture, OKRs, roadmap development, Python/Java/Go, AWS — **and**: fraud mitigation, trust & safety platform design, identity verification, document review automation, risk-aware product delivery, regulatory/compliance engineering (GovTech, international expansion)
+**Moderate match areas:** Go (used but not primary), data science/modeling (partners with DS teams; not a modeler himself), frontend development (full-stack background at Vicor, not recent)
+**Weak match areas:** Deep ML research/modeling, pure frontend/mobile, roles without people management scope
 
 ### 2. Experience Match (0-100)
 Does work history align with what they're looking for?
@@ -30,9 +30,9 @@ Does work history align with what they're looking for?
 | 40-59 | Adjacent experience, would need to make the case |
 | 0-39 | Unrelated experience |
 
-**Strong:** Engineering management (8+ years at Lyft + Meta), LLM/AI product delivery, platform infrastructure, driver/marketplace operations, cloud database services (Oracle), regulatory/compliance systems
-**Moderate:** VP-level scope (has acted as VP-equivalent at Lyft but without the title), enterprise SaaS, fintech/payments
-**Entry-level:** Roles at pure research orgs (no ML research background), hardware/embedded, pure data engineering
+**Strong:** Engineering management (8+ years at Lyft + Meta), LLM/AI product delivery, platform infrastructure, driver/marketplace operations, cloud database services (Oracle), regulatory/compliance systems, **fraud reduction and trust & safety** (Selfie Challenge: 60% fraud reduction; identity verification; document review; GovTech compliance; risk cross-functional programs)
+**Moderate:** VP-level scope (acted as VP-equivalent at Lyft without the title), enterprise SaaS, fintech/payments
+**Entry-level:** Pure ML research, hardware/embedded, pure data engineering
 
 ### 3. Behavioral/Culture Fit (0-100)
 Does the role and company culture match the behavioral profile?

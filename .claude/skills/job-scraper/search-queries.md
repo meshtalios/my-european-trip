@@ -56,7 +56,22 @@ LinkedIn: "Senior Engineering Manager" "Glean" OR "Harvey" OR "Sierra" OR "Cogni
 LinkedIn: "Engineering Manager" "infrastructure" "AI" "San Francisco" OR "Remote"
 ```
 
-### Priority 4: Capacity / Governance / Ads Infra (adjacent, high match)
+### Priority 4: Risk, Fraud & Trust Safety Engineering Leadership
+
+Strong domain match from Lyft GovTech, identity verification, and Selfie Challenge work.
+
+```
+LinkedIn: "Engineering Manager" "fraud" "risk" United States
+LinkedIn: "Director of Engineering" "trust and safety" United States
+LinkedIn: "Engineering Manager" "identity" "fraud" United States
+LinkedIn: "Senior Engineering Manager" "risk" "fintech" OR "marketplace" United States
+LinkedIn: "Director" "fraud detection" OR "fraud prevention" United States
+LinkedIn: "Engineering Manager" "compliance" "platform" United States
+```
+
+Target companies for this dimension: Stripe, Airbnb, Uber, Chime, Plaid, Checkout.com, Socure, Sardine, Sift, Unit21, Persona, Riskified
+
+### Priority 5: Capacity / Governance / Ads Infra (adjacent, high match)
 
 Roles similar to current Meta scope.
 
@@ -80,6 +95,10 @@ Databricks, Scale AI, Replicate, Weights & Biases, LlamaIndex, Hugging Face, Ver
 **Tier 3 — High-comp / strategic AI at top-tier non-AI-first companies:**
 Netflix, Stripe, Airbnb, Uber, Doordash, Instacart, Figma, Notion
 *(Only pursue if role has real AI scope OR total comp is exceptional)*
+
+**Tier 3b — Risk, Fraud & Trust Safety specialists (strong domain match):**
+Stripe (fraud/risk), Airbnb (trust & safety), Uber (risk), Chime, Plaid, Checkout.com,
+Socure, Sardine, Sift, Unit21, Persona, Riskified, Resistant AI
 
 **Tier 4 — Big Tech AI orgs (selective):**
 OpenAI, Google DeepMind, Amazon AGI, Apple MLR
@@ -108,6 +127,7 @@ Only include jobs posted within the last 14 days, or with an application deadlin
 - 0-to-1, founding engineer, product roadmap, technical strategy
 - Cross-functional, stakeholder alignment, OKRs
 - Capacity management, platform governance, distributed systems
+- Fraud, trust & safety, identity verification, risk, compliance, document review, onboarding
 
 ## Red Flag Keywords (flag for review)
 
@@ -118,7 +138,8 @@ Only include jobs posted within the last 14 days, or with an application deadlin
 
 ## Adapting Queries
 
-- `/scrape ai infra` → Priority 1 + 3 queries
+- `/scrape ai infra` → Priority 1 + 5 queries
 - `/scrape ai product` → Priority 2 + 3 queries
+- `/scrape fraud` or `/scrape risk` → Priority 4 queries + Tier 3b company searches
 - `/scrape remote` → all categories filtered to Remote
 - `/scrape [company name]` → direct career page search for that company

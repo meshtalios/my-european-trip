@@ -61,7 +61,8 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
   - Mentored junior engineers on software quality and production delivery practices
 
 ### Technical Skills
-- **AI/ML/LLM:** Machine learning, GenAI, LLM applications, RAG, agentic AI, prompt-driven workflows, document-review automation, fraud mitigation, AI-assisted operations, model-serving efficiency, model lifecycle management
+- **AI/ML/LLM:** Machine learning, GenAI, LLM applications, RAG, agentic AI, prompt-driven workflows, document-review automation, AI-assisted operations, model-serving efficiency, model lifecycle management
+- **Risk, Fraud & Trust:** Driver onboarding fraud reduction (60% in 9 months via Selfie Challenge), identity verification, document review automation, fraud signal analysis, trust & safety platform design, regulatory compliance (GovTech, international expansion to Canada), cross-functional risk program execution (legal, compliance, data science, ops, engineering)
 - **Engineering Leadership:** Engineering management, team scaling, technical strategy, roadmap development, OKRs, cross-functional leadership, stakeholder management, mentoring, promotion readiness, organizational change, execution planning
 - **Platforms & Architecture:** Ads serving infrastructure, distributed systems, cloud architecture, microservices, platform governance, capacity planning, quota management, high availability, disaster recovery, REST APIs, data warehousing, Kafka
 - **Hands-On Execution:** MVP development, architecture reviews, system design, operational excellence, reliability, cost optimization, cloud database lifecycle, Python, Java, Go, AWS, Oracle, DynamoDB
