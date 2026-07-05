@@ -87,17 +87,24 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 - **Secondary:** Head of Engineering (AI/ML), Director of Product Engineering, VP Engineering (AI-first companies)
 - **Positioning:** Hands-on engineering leader who spans product strategy, technical roadmap, and execution — not a pure people manager; brings staff-level technical judgment to ambiguous 0-to-1 and platform problems
 
-### Target Sectors
-- **AI-first / Foundation model companies:** OpenAI, Anthropic, Mistral, Cohere, Together AI, Perplexity, Cognition, Poolside
-- **AI infrastructure & tooling:** Databricks, Scale AI, Anyscale, Modal, Replicate, Weights & Biases, Unstructured, LlamaIndex, LangChain
-- **Big Tech AI orgs:** Meta (AI infra/FAIR), Google DeepMind, Amazon AGI, Apple MLR, Microsoft AI
-- **AI-native product companies:** Glean, Harvey, Ironclad, Otter.ai, Sierra, Decagon, Luma AI
-- **High-growth marketplace/platform:** Stripe, Airbnb, Uber, Doordash, Instacart
+### Target Sectors (priority order)
+- **Late-stage AI startups (Series C – pre-IPO):** Companies where AI is the core product and there's meaningful equity upside — Anthropic, Cohere, Perplexity, Mistral, Cognition, Poolside, Together AI, Anyscale, Modal, Glean, Harvey, Sierra, Decagon, Luma AI, ElevenLabs, Runway, Otter.ai
+- **AI infrastructure & tooling:** Databricks, Scale AI, Replicate, Weights & Biases, Unstructured, LlamaIndex — established players with strong AI focus
+- **Strategic AI at top-tier companies (high comp or strong AI investment):** Netflix, Stripe, Airbnb, Uber, Doordash — not AI-first but pay extremely well and/or have credible AI strategies
+- **Big Tech AI orgs (selective):** OpenAI, Google DeepMind, Amazon AGI, Apple MLR — only roles with genuine AI product or infra scope, not support/ops
+
+### Location Preferences
+- **Remote** — strongly preferred
+- **SF Bay Area hybrid** — acceptable up to 3 days/week in office; Dublin CA home base
+- **More than 3 days on-site** — deal-breaker even within Bay Area
+- **Relocation** — deal-breaker
 
 ### Deal-breakers
-- No fully on-site roles requiring relocation outside SF Bay Area
-- No roles that are purely IC (individual contributor) without a path to management
-- No roles without meaningful AI/ML scope in the product or platform
+- More than 3 days/week on-site (anywhere)
+- Relocation required outside SF Bay Area
+- Purely IC role with no management scope
+- No meaningful AI/ML scope in the product or platform
+- Early-stage (<Series B) where risk/reward doesn't fit current career stage
 
 ## Repo Structure
 - `cv/` - LaTeX CV variants (moderncv template, banking style)

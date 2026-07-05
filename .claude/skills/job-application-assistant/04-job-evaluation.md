@@ -47,9 +47,11 @@ Does the role and company culture match the behavioral profile?
 **Red flags to research:** Department disorganization, work dominated by maintenance over development, poor chemistry with leadership, culture mismatches. Check reviews, media coverage, LinkedIn connections, and network contacts for insider perspective.
 
 ### 4. Location & Logistics (Pass/Fail + Notes)
-- Within commute range: PASS
-- Remote with occasional office: PASS
-- Requires relocation: FAIL (deal-breaker)
+- Remote (any location): PASS
+- SF Bay Area hybrid, ≤3 days/week on-site: PASS
+- SF Bay Area hybrid, 4–5 days/week on-site: FAIL (deal-breaker)
+- Requires relocation outside SF Bay Area: FAIL (deal-breaker)
+- Outside SF Bay Area, remote: PASS
 - Frequent international travel: FLAG (discuss with user)
 
 ### 5. Career Alignment & Motivation (0-100)
@@ -76,10 +78,16 @@ Does this role advance career goals and contain tasks that energize?
 - Tasks that drain: Pure maintenance/reliability work with no product or AI scope, siloed roles without cross-functional influence, roles with no people management
 - Non-task factors: Company's AI conviction and investment, team technical caliber, autonomy to set AI strategy, clear path to Director/VP
 
+**Company stage preference:**
+- **Sweet spot**: Late-stage AI startups (Series C – pre-IPO) where AI is the core product and equity upside is real
+- **Also strong**: Established AI infra/tooling companies (Databricks, Scale AI, Weights & Biases, etc.)
+- **Open to**: Top-tier non-AI-first companies (Netflix, Stripe, Airbnb, Uber) if comp is exceptional OR AI strategy is credible and well-resourced
+- **Avoid**: Pre-Series B (risk/reward doesn't fit); companies where "AI" is a feature, not the product
+
 **Life situation alignment:**
-- **Location**: SF Bay Area (Dublin, CA); strongly prefer remote or hybrid; no relocation
+- **Location**: Dublin, CA (SF Bay Area); strongly prefer remote; hybrid acceptable at ≤3 days/week in Bay Area only; 4+ days on-site is a deal-breaker anywhere
 - **Seniority**: Targeting Senior EM, Director, VP — not IC roles
-- **AI scope**: Must have meaningful AI/ML product or infrastructure scope; will not consider purely ops/backend roles without AI angle
+- **AI scope**: Must have meaningful AI/ML product or infrastructure scope in the role itself; pure backend/ops with no AI angle is a pass
 
 ### 6. Salary Benchmark (Optional)
 

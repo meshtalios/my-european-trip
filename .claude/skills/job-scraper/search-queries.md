@@ -70,26 +70,33 @@ LinkedIn: "Engineering Manager" "ML serving" OR "model lifecycle" United States
 
 ## Target Companies (prioritize career page searches for these)
 
-**AI Foundation / Research:**
-OpenAI, Anthropic, Mistral, Cohere, Together AI, Perplexity, Poolside, Cognition
+**Tier 1 — Late-stage AI startups (Series C – pre-IPO, AI-core):**
+Anthropic, Cohere, Perplexity, Mistral, Cognition, Poolside, Together AI, Anyscale, Modal,
+Glean, Harvey, Sierra, Decagon, Luma AI, ElevenLabs, Runway, Otter.ai, Unstructured
 
-**AI Infrastructure & Tooling:**
-Databricks, Scale AI, Anyscale, Modal, Replicate, Weights & Biases, Unstructured, LlamaIndex
+**Tier 2 — Established AI infra & tooling:**
+Databricks, Scale AI, Replicate, Weights & Biases, LlamaIndex, Hugging Face, Vertex AI partners
 
-**AI-native Product:**
-Glean, Harvey, Ironclad, Otter.ai, Sierra, Decagon, Luma AI, ElevenLabs, Runway
+**Tier 3 — High-comp / strategic AI at top-tier non-AI-first companies:**
+Netflix, Stripe, Airbnb, Uber, Doordash, Instacart, Figma, Notion
+*(Only pursue if role has real AI scope OR total comp is exceptional)*
 
-**Big Tech AI Orgs:**
-Meta (FAIR/GenAI), Google DeepMind, Amazon AGI, Apple MLR, Microsoft AI
+**Tier 4 — Big Tech AI orgs (selective):**
+OpenAI, Google DeepMind, Amazon AGI, Apple MLR
+*(Only roles with genuine AI product/infra scope)*
 
 ---
 
 ## Location Filter
 
-- **Remote** — strongly preferred
-- **SF Bay Area (SF, South Bay, East Bay)** — acceptable; Dublin CA home base
-- **NYC / Seattle** — flag for discussion; would need compelling reason
+- **Remote** — strongly preferred; top priority in results
+- **SF Bay Area hybrid, ≤3 days/week on-site** — acceptable; flag the on-site frequency in results
+- **SF Bay Area hybrid, 4–5 days/week** — skip (deal-breaker)
+- **Outside Bay Area, remote** — acceptable
+- **Outside Bay Area, requires on-site** — skip (deal-breaker)
 - **Requires relocation** — skip (deal-breaker)
+
+When on-site frequency is not specified in the posting, note it as "office policy unknown — verify before applying."
 
 ## Date Filter
 
