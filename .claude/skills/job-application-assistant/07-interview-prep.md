@@ -57,6 +57,13 @@ Keep answers to 1-2 minutes. Be specific. End with what you learned or would do 
 **R:** Technical strategy in progress; expected to materially improve infrastructure utilization and reduce serving overhead in a model-heavy production environment.
 **Use for:** "Tell me about a technical problem you diagnosed at the infrastructure level," "How do you balance reliability and efficiency?", "Give me an example of applying technical judgment at scale."
 
+### 8. SpaceMatch — Solo Founder & Marketplace Build (0-to-1 + Entrepreneurial Mindset)
+**S:** My wife runs a paint party business and repeatedly struggled to connect with event hosts who needed artists for private events. There was no good platform for this niche.
+**T:** Validate the idea and build a working marketplace from scratch as a solo founder while still employed full-time.
+**A:** Designed, built, and deployed an end-to-end marketplace prototype connecting visual artists with event hosts. Acted as sole product owner, designer, and engineer. Applied to Y Combinator S2025.
+**R:** Shipped a working product; listed on YC. Did not get selected; did not have bandwidth to scale it further as a side project. The experience sharpened my 0-to-1 instincts and end-to-end product judgment.
+**Use for:** "Tell me about a time you built something from scratch," "Do you have entrepreneurial experience?", "How do you think about product outside of your day job?", "What does bias for action look like for you?"
+
 ## Common Tough Questions
 
 ### "Why are you looking to leave Meta?"

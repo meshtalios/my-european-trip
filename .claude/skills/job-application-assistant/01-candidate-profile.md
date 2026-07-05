@@ -5,7 +5,7 @@
 - **Location:** Dublin, CA, SF Bay Area
 - **Phone:** +1 408-892-2314
 - **Email:** maheshmanjrek@gmail.com
-- **LinkedIn:** [Your LinkedIn URL — fill in]
+- **LinkedIn:** https://www.linkedin.com/in/maheshmanjrekar
 - **GitHub:** [Your GitHub URL — fill in if applicable]
 - **Languages:** English (fluent)
 - **Status:** Employed at Meta; open to senior leadership opportunities
@@ -15,26 +15,34 @@
 
 | Degree | Institution | Notes |
 |--------|-------------|-------|
-| MS, Information Technology | Worcester Polytechnic Institute | |
+| MS, Information Technology | Worcester Polytechnic Institute (2005–2006, Worcester MA) | Focus: software architecture, distributed systems, applied computing |
 | BE, Electronics Engineering | Mumbai University | |
 
 ## Professional Experience
 
-### Engineering Manager, Ads Serving Infrastructure — Meta (January 2026 – Present)
+### Engineering Manager, Ads Capacity Management & Platform Governance — Meta (January 2026 – Present)
 Sunnyvale, CA
-- Lead engineering teams in Meta's Ads Serving Infrastructure focused on platform governance, capacity-management efficiency, resource utilization, and operational mechanisms for large-scale advertising systems
+- Lead engineering teams in Ads Serving Infrastructure focused on capacity management, platform governance, and ML model utilization across large-scale advertising systems
+- Built governance framework for ads serving capacity, including automated escalation policies and SLA enforcement for memory quota management across ML ranking models
 - Conceptualized and built an MVP for a self-service capacity-management tool enabling Capacity Managers to streamline operational guidelines, quota-management workflows, and governance artifacts
-- Developed a technical strategy to reclaim memory from unused ML models in ad-ranking services, improving infrastructure utilization and reducing serving overhead in model-heavy production environments
+- Developed a technical strategy to reclaim memory from unused ML models in ad-ranking services, improving infrastructure utilization and reducing serving overhead
 - Partner with engineering, capacity, and operations stakeholders to translate infrastructure constraints, capacity policies, and ML-serving requirements into scalable platform mechanisms
 - Stay hands-on in early-stage strategy and system design, clarifying requirements, shaping technical direction, and converting ambiguous platform needs into executable engineering plans
 
+### Founder / Solo Engineer — SpaceMatch (2025)
+SF Bay Area · Independent Project · YC S2025 Applicant
+- Built a working prototype marketplace connecting visual artists with event hosts for private paint party experiences
+- Sole founder, product owner, and engineer — designed, built, and deployed end-to-end
+- Applied to Y Combinator S2025 (listed on YC); did not advance; did not have bandwidth to scale further
+
 ### Engineering Manager — Lyft (November 2017 – January 2026)
 San Francisco, CA
-- Led engineering teams across GovTech, Driver Onboarding, New Drivers, and core driver platform initiatives; owned systems for regulatory compliance, international expansion, onboarding, document review, identity verification, and fraud reduction
+- **Founding engineer** on Lyft's vehicle rentals platform (now Fleet Management / Flexdrive) — built 0-to-1 before transitioning to EM across multiple driver platform teams
+- Led engineering teams across GovTech, Driver Onboarding, New Drivers, and core driver platform; owned systems for regulatory compliance, international expansion, onboarding, document review, identity verification, and fraud reduction
 - Designed and implemented a multi-model LLM strategy for driver document review, reducing approval time by **70%** and delivering **$40M in annual operational savings**
-- Architected and deployed a RAG knowledge base and LLM-powered chatbot for review agents, improving access to compliance and policy knowledge and enabling more consistent review decisions
-- Led AI/ML-enabled automation across document review and onboarding by connecting product requirements, compliance constraints, operational metrics, data signals, and engineering delivery
+- Architected and deployed a RAG knowledge base and LLM-powered chatbot for review agents, improving compliance policy access and review consistency
 - Spearheaded the Selfie Challenge product launch, reducing driver onboarding fraud by **60% within nine months**
+- Led GovTech team through international expansion to **Canada**, navigating provincial licensing and regulatory compliance
 - Founded the Core Driver Platform Virtual Team and built a three-year technical roadmap informing execution across six teams
 - Stabilized GovTech and New Drivers teams during restructuring by clarifying priorities, rebuilding execution rhythms, and maintaining delivery continuity through ambiguity
 - Mentored **five team members to promotion** and coached a senior engineer into an Engineering Manager role
@@ -50,8 +58,14 @@ Redwood City, CA
 
 ### Lead Software Engineer — Vicor Corporation (May 2006 – May 2014)
 Andover, MA
-- Designed and developed full-stack supply-chain software solutions, improving operational visibility, workflow consistency, and process efficiency
-- Mentored junior engineers on best practices, code quality, maintainability, and pragmatic delivery
+- Designed and developed full-stack SOA web applications for supply chain, integrated with ERP platforms
+- Built systems for order management, order promising, supply-demand planning, and inventory workflows
+- Led integration architecture connecting supply chain apps to ERP for end-to-end operational visibility
+- Mentored junior engineers on software quality and production delivery practices
+
+## Independent Projects
+
+- **SpaceMatch** (2025): Marketplace connecting visual artists with event hosts for private paint party experiences. Sole founder, engineer, and product owner. Applied to Y Combinator S2025.
 
 ## Technical Skills
 

@@ -17,6 +17,7 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 - **Email:** maheshmanjrek@gmail.com
 - **Languages:** English (fluent)
 - **Status:** Employed at Meta (open to opportunities)
+- **LinkedIn:** https://www.linkedin.com/in/maheshmanjrekar
 - **LinkedIn headline:** "Engineering Manager at Meta | AI/ML Infrastructure | LLM Systems | 18+ Years Building Scalable Platforms"
 
 ### Education
@@ -25,18 +26,25 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 
 ### Professional Experience
 
-- **Engineering Manager, Ads Serving Infrastructure** (January 2026 – Present) — **Meta**, Sunnyvale, CA
-  - Lead engineering teams in Meta's Ads Serving Infrastructure, focused on platform governance, capacity-management efficiency, resource utilization, and operational mechanisms for large-scale advertising systems
+- **Engineering Manager, Ads Capacity Management & Platform Governance** (January 2026 – Present) — **Meta**, Sunnyvale, CA
+  - Lead engineering teams in Ads Serving Infrastructure focused on capacity management, platform governance, and ML model utilization across large-scale advertising systems
+  - Built governance framework for ads serving capacity, including automated escalation policies and SLA enforcement for memory quota management across ML ranking models
   - Conceptualized and built an MVP for a self-service capacity-management tool enabling Capacity Managers to streamline quota-management workflows and governance artifacts
   - Developed a technical strategy to reclaim memory from unused ML models in ad-ranking services, improving infrastructure utilization and reducing serving overhead
   - Partner with engineering, capacity, and operations stakeholders to translate infrastructure constraints, capacity policies, and ML-serving requirements into scalable platform mechanisms
 
+- **Founder / Solo Engineer** (2025) — **SpaceMatch** (Independent Project · YC S2025 Applicant)
+  - Built a working prototype marketplace connecting visual artists with event hosts for private paint party experiences; sole founder, product owner, and engineer
+  - Designed, built, and deployed end-to-end marketplace platform from scratch
+  - Applied to Y Combinator S2025 (listed on YC); did not advance; did not have bandwidth to scale further
+
 - **Engineering Manager** (November 2017 – January 2026) — **Lyft**, San Francisco, CA
+  - Founding engineer on Lyft's vehicle rentals platform (now Fleet Management / Flexdrive); built 0-to-1 from scratch before transitioning to EM across multiple driver platform teams
   - Led engineering teams across GovTech, Driver Onboarding, New Drivers, and core driver platform; owned systems for regulatory compliance, international expansion, onboarding, document review, identity verification, and fraud reduction
   - Designed and implemented a multi-model LLM strategy for driver document review: **70% reduction in approval time** and **$40M in annual operational savings**
   - Architected and deployed a RAG knowledge base and LLM-powered chatbot for review agents, improving compliance and policy access and review consistency
-  - Led AI/ML-enabled automation across document review and onboarding by connecting product requirements, compliance constraints, operational metrics, data signals, and engineering delivery
   - Spearheaded the Selfie Challenge product launch, reducing driver onboarding fraud by **60% within nine months**
+  - Led GovTech team through international expansion to Canada, navigating provincial licensing and regulatory compliance
   - Founded the Core Driver Platform Virtual Team and built a three-year technical roadmap that informed execution across six teams
   - Mentored five team members to promotion; coached a senior engineer into an Engineering Manager role
   - Facilitated cross-functional OKR execution across product, operations, legal, compliance, risk, data, and engineering stakeholders
@@ -48,8 +56,9 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
   - Contributed to lifecycle operations for cloud databases: scaling, backup, patching, reliability, and operational automation
 
 - **Lead Software Engineer** (May 2006 – May 2014) — **Vicor Corporation**, Andover, MA
-  - Designed and developed full-stack supply-chain software solutions, improving operational visibility and process efficiency
-  - Mentored junior engineers on engineering best practices, code quality, and pragmatic delivery
+  - Designed and developed full-stack SOA web applications for supply chain, integrated with ERP platforms; covered order management, order promising, supply-demand planning, and inventory workflows
+  - Led integration architecture connecting supply chain apps to ERP for end-to-end operational visibility
+  - Mentored junior engineers on software quality and production delivery practices
 
 ### Technical Skills
 - **AI/ML/LLM:** Machine learning, GenAI, LLM applications, RAG, agentic AI, prompt-driven workflows, document-review automation, fraud mitigation, AI-assisted operations, model-serving efficiency, model lifecycle management
@@ -57,15 +66,21 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 - **Platforms & Architecture:** Ads serving infrastructure, distributed systems, cloud architecture, microservices, platform governance, capacity planning, quota management, high availability, disaster recovery, REST APIs, data warehousing, Kafka
 - **Hands-On Execution:** MVP development, architecture reviews, system design, operational excellence, reliability, cost optimization, cloud database lifecycle, Python, Java, Go, AWS, Oracle, DynamoDB
 
+### Independent Projects
+- **SpaceMatch** (2025) — Founder & Solo Engineer. Marketplace connecting visual artists with event hosts for private paint party experiences. Built end-to-end prototype. Applied to Y Combinator S2025.
+
 ### Selected Impact
 | Impact Area | Result |
 |---|---|
 | LLM-enabled operations | Reduced document approval time by 70%; $40M annual operational savings |
 | RAG and agent tooling | Built RAG knowledge base + LLM chatbot to improve review-agent productivity |
 | Fraud mitigation | Reduced driver onboarding fraud by 60% within nine months |
-| ML infrastructure efficiency | Strategy to reclaim memory from unused ML models in ad-ranking services |
+| 0-to-1 product | Founding engineer on Lyft vehicle rentals platform (now Fleet Management/Flexdrive) |
+| International expansion | Led GovTech team through Canada expansion; navigated provincial licensing and compliance |
+| ML infrastructure efficiency | Governance framework + SLA enforcement for ML model memory quota at Meta ads infra |
 | Technical leadership | Founded Core Driver Platform Virtual Team; three-year roadmap across six teams |
 | Leadership development | Mentored five promotions; coached a senior engineer into an EM role |
+| Solo founding | Built SpaceMatch marketplace prototype; YC S2025 applicant |
 
 ### Target Roles
 - **Primary:** Senior Engineering Manager, Director of Software Engineering, VP of Engineering
